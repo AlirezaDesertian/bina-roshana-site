@@ -140,6 +140,25 @@ button,a {
   letter-spacing: .04em;
 }
 
+.brand-logo {
+  display: block;
+  height: 54px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-footer {
+  display: inline-flex;
+  background: #ffffff;
+  padding: 8px 14px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+.brand-footer .brand-logo {
+  height: 48px;
+}
+
 .navlinks {
   display: flex;
   align-items: center;
@@ -976,6 +995,9 @@ textarea {
   }
   .nav {
     height: 70px;
+  }
+  .brand-logo {
+    height: 44px;
   }
   .menu-toggle {
     display: block;

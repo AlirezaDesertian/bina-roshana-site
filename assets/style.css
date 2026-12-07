@@ -1,6 +1,14 @@
 /* Bina Roshana Fanavar — responsive RTL biotech design system */
 
-/* Offline-ready: use locally installed Vazirmatn when available, then system sans-serif. */
+/* Offline-ready: locally bundled Vazirmatn variable font. */
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('fonts/Vazirmatn-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   --navy: #0A2540;

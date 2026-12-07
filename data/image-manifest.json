@@ -1,0 +1,208 @@
+{
+  "logo": {
+    "webp": "assets/images/logo.webp",
+    "png": "assets/images/logo.png"
+  },
+  "products": [
+    "assets/images/products/brf-dpsc-009.webp",
+    "assets/images/products/brf-hrec-005.webp",
+    "assets/images/products/brf-ker-002.webp",
+    "assets/images/products/brf-lsc-003.webp",
+    "assets/images/products/brf-oadsc-004.webp",
+    "assets/images/products/brf-om-007.webp",
+    "assets/images/products/brf-rpe-001.webp",
+    "assets/images/products/brf-ten-008.webp",
+    "assets/images/products/brf-tf-006.webp",
+    "assets/images/products/brf-wjmsc-010.webp"
+  ],
+  "site": {
+    "cell-culture": [
+      {
+        "path": "assets/images/site/cell-culture/cell-01.webp",
+        "source_name": "#bioengineer     #biotechnology     #biotech     #biochem     #cells       #student     #medstudent.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-02.webp",
+        "source_name": "08d0ca2f-6a36-4664-b4f1-f1898b8d79da.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-03.webp",
+        "source_name": "16 Top Doctors Predict the Biggest Beauty_.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-04.webp",
+        "source_name": "A modern microscope focused on a petri dish containing mesenchymal stem cells_.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-05.webp",
+        "source_name": "Cell culture.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-06.webp",
+        "source_name": "e9254025-6f17-4ad9-acf4-34d6a029294a.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-07.webp",
+        "source_name": "Incubators from Thermo Fisher, Sheldon and Benchmark _ Laboratory Equipment.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-08.webp",
+        "source_name": "just another day in the lab.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-09.webp",
+        "source_name": "NetNewsLedger - P21_ A Speculative Lens on_.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-10.webp",
+        "source_name": "Primary Cell Culture Market Demand, Trends & Forecast by 2034.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-11.webp",
+        "source_name": "the love hypothesis _ adam carlsen.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-12.webp",
+        "source_name": "Tissue culture practical, VOICE Science for Patient Advocates course 2014_ Photo by Marianne Baker.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-13.webp",
+        "source_name": "Trial Will Assess Mesenchymal Stem Cell Therapy for Progressive MS.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-14.webp",
+        "source_name": "Χαμηλός αιματοκρίτης, έλλειψη βιταμινών; Τι σημαίνουν τα αποτελέσματα από τις εξετάσεις αίματος.jpeg"
+      },
+      {
+        "path": "assets/images/site/cell-culture/cell-15.webp",
+        "source_name": "プラークアッセイの準備として6ウェルプレートから細胞培養液を除去する科学者 - COVID-19（新型コロナウイルス感染症 Poster_ - B3(364×515) _ ブラック(アルミ) _ 余白あり.jpeg"
+      }
+    ],
+    "molecular": [
+      {
+        "path": "assets/images/site/molecular/mol-01.webp",
+        "source_name": "066768e5-80d4-427b-aead-b7e65dadda03.jpeg"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-02.webp",
+        "source_name": "516d190b-9f10-4a88-a950-f605a2c65e95.jpeg"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-03.webp",
+        "source_name": "b96574e4-ae51-49bf-bbd5-ef71febfdf1d.jpeg"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-04.webp",
+        "source_name": "c19bb291-912e-4298-8551-a17d45b18746.jpeg"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-05.webp",
+        "source_name": "d24cd07a-ceef-4421-a585-c89ccbffad07.jpeg"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-06.webp",
+        "source_name": "dna-replication-doodling_creates-itself_1m.jpeg"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-07.webp",
+        "source_name": "download.webp"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-08.webp",
+        "source_name": "Electrophoresis Set-up.jpeg"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-09.webp",
+        "source_name": "Fluoride_ Risks, uses, and side effects.jpeg"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-10.webp",
+        "source_name": "Isometric Sketch - Molecular Biology - Laboratory Set royalty free illustration.jpeg"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-11.webp",
+        "source_name": "Real-time thermal cycler service.jpeg"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-12.webp",
+        "source_name": "Research lab stock image_ Image of glass, assay, glassware - 10474123.jpeg"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-13.webp",
+        "source_name": "Seeing the results from PCR using gel electrophoresis.jpeg"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-14.webp",
+        "source_name": "shutterstock_372894475.jpg"
+      },
+      {
+        "path": "assets/images/site/molecular/mol-15.webp",
+        "source_name": "stem study.jpeg"
+      }
+    ],
+    "lab-space": [
+      {
+        "path": "assets/images/site/lab-space/lab-01.webp",
+        "source_name": "69f4dda7-c698-4389-b82a-d8da4689b58e.jpeg"
+      },
+      {
+        "path": "assets/images/site/lab-space/lab-02.webp",
+        "source_name": "A busy day on the lab.jpeg"
+      },
+      {
+        "path": "assets/images/site/lab-space/lab-03.webp",
+        "source_name": "A Possible New Gait Way_ Spinal Cord Stimulation.jpeg"
+      },
+      {
+        "path": "assets/images/site/lab-space/lab-04.webp",
+        "source_name": "career-paths-in-silicon-valleys-biotech-industry-a-learning-overview.png"
+      },
+      {
+        "path": "assets/images/site/lab-space/lab-05.webp",
+        "source_name": "The Science of Reiki_ Understanding the Energetic Principles.jpeg"
+      },
+      {
+        "path": "assets/images/site/lab-space/lab-06.webp",
+        "source_name": "Why You Should Never Use Bleach To Clean Mold.jpeg"
+      }
+    ],
+    "general": [
+      {
+        "path": "assets/images/site/general/gen-01.webp",
+        "source_name": "0a693fb2-a8fa-401d-b135-ba6b02b37ae5.jpeg"
+      },
+      {
+        "path": "assets/images/site/general/gen-02.webp",
+        "source_name": "a1eca55d-84a7-4770-9f98-3e054370d379.jpeg"
+      },
+      {
+        "path": "assets/images/site/general/gen-03.webp",
+        "source_name": "a341f876-f24c-4299-8680-2f9bb0fd6e7b.jpeg"
+      },
+      {
+        "path": "assets/images/site/general/gen-04.webp",
+        "source_name": "anime nice.jpeg"
+      },
+      {
+        "path": "assets/images/site/general/gen-05.webp",
+        "source_name": "Download premium png of Science icons PNG with transparent background, featuring lab equipment_ by Extra about ascii art, background, png, space, and cute 25572963.jpeg"
+      },
+      {
+        "path": "assets/images/site/general/gen-06.webp",
+        "source_name": "Explore the Future of Biological Research with Innovative Design.jpeg"
+      },
+      {
+        "path": "assets/images/site/general/gen-07.webp",
+        "source_name": "Free  Doctors, Blue, Uniform Background Images, Doctor Background Photo Background PNG and Vectors.jpeg"
+      },
+      {
+        "path": "assets/images/site/general/gen-08.webp",
+        "source_name": "Gemini Staffing Consultants _ Staffing Life Sciences.jpeg"
+      },
+      {
+        "path": "assets/images/site/general/gen-09.webp",
+        "source_name": "Science Project Border Ideas.jpeg"
+      }
+    ]
+  }
+}

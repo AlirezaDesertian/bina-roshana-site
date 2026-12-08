@@ -1106,3 +1106,313 @@ textarea {
     transition-duration: .01ms!important;
   }
 }
+
+/* === Phase 2: Products (Cell Bank, Secretome, Exosome) & Services === */
+.product-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 22px;
+}
+
+.tab-pill {
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--navy);
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-size: .85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.tab-pill:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+.tab-pill.active {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--white);
+}
+
+.product-group {
+  margin-top: 38px;
+}
+
+.product-group[hidden] {
+  display: none;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.product-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 28px #0a25400a;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.product-card[hidden] {
+  display: none;
+}
+
+.product-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: #0b192c;
+  overflow: hidden;
+}
+
+.product-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .35s ease;
+}
+
+.product-card:hover .product-media img {
+  transform: scale(1.04);
+}
+
+.product-code-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(10, 37, 64, 0.88);
+  color: #ffffff;
+  font-size: .74rem;
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: 999px;
+  direction: ltr;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.product-ruo-badge {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(0, 163, 137, 0.92);
+  color: #ffffff;
+  font-size: .7rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.product-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+}
+
+.product-status-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: .72rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.status-badge.confirmed {
+  background: #e8f7f4;
+  color: #007d6a;
+}
+
+.status-badge.partial,
+.status-badge.sample {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.product-body h3 {
+  margin: 2px 0 0;
+  color: var(--navy);
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+
+.product-title-en {
+  font-size: .8rem;
+  color: var(--muted);
+  direction: ltr;
+  text-align: right;
+  line-height: 1.4;
+}
+
+.product-specs {
+  margin: 6px 0 2px;
+  padding: 11px 13px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  display: grid;
+  gap: 7px;
+  font-size: .8rem;
+}
+
+.spec-item {
+  display: grid;
+  gap: 1px;
+}
+
+.spec-label {
+  color: var(--muted);
+  font-weight: 700;
+  font-size: .73rem;
+}
+
+.spec-val {
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+.product-code-note {
+  font-size: .74rem;
+  color: #92400e;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 10px;
+  padding: 7px 10px;
+  line-height: 1.5;
+}
+
+.product-actions {
+  margin-top: auto;
+  padding-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+
+.btn.sm {
+  padding: 9px 11px;
+  font-size: .8rem;
+  border-radius: 11px;
+  text-align: center;
+}
+
+/* Services Phase 2 Enhancements */
+.service-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.service-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 14px;
+  background: #0b192c;
+}
+
+.service-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.service-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.service-en {
+  font-size: .8rem;
+  color: var(--muted);
+  direction: ltr;
+  text-align: right;
+  margin: -2px 0 8px;
+}
+
+.service-meta-box {
+  margin: 10px 0 6px;
+  padding: 12px 14px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  display: grid;
+  gap: 8px;
+  font-size: .83rem;
+}
+
+.service-meta-box strong {
+  color: var(--navy);
+  font-size: .78rem;
+  display: block;
+}
+
+.service-actions {
+  margin-top: auto;
+  padding-top: 14px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.prefill-banner {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: #e8f7f4;
+  border: 1px solid #99e2d2;
+  color: #065f46;
+  padding: 11px 14px;
+  border-radius: 13px;
+  font-size: .85rem;
+  margin-bottom: 16px;
+}
+
+.prefill-banner.visible {
+  display: flex;
+}
+
+@media (max-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+  .product-actions {
+    grid-template-columns: 1fr;
+  }
+}
+@media print { .primary, .product-ruo-badge, .product-code-badge, .status-badge { -webkit-print-color-adjust: exact; print-color-adjust: exact; } .primary { border: 1px solid #00A389; color: #0A2540 !important; } }

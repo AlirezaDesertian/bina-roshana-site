@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+6 0 obj
+<< /Length 1236 >>
+0.04 0.145 0.25 rg
+40 725 515 72 re f
+1 1 1 rg
+BT /F2 16 Tf 56 768 Td (Bina Roshana Fanavar - Technical Datasheet) Tj ET
+BT /F1 10 Tf 56 744 Td (SAMPLE RUO CATALOG TEMPLATE | Replace with final client PDF) Tj ET
+0 0.64 0.54 rg
+40 719 515 4 re f
+0.06 0.09 0.16 rg
+BT /F2 13 Tf 44 685 Td (Product Code: BRF-DPSC-009) Tj ET
+BT /F2 12 Tf 44 662 Td (Product Name: Dental Pulp Stem Cells \(DPSC\)) Tj ET
+BT /F1 11 Tf 44 638 Td (Category: Primary Human Cell Bank) Tj ET
+BT /F1 10 Tf 44 614 Td (Status: Initial Sample Datasheet - Pending Final Client Verification) Tj ET
+0.97 0.98 0.99 rg
+40 520 515 72 re f
+0.85 0.88 0.92 RG 1 w
+40 520 515 72 re S
+0.04 0.145 0.25 rg
+BT /F2 10 Tf 52 570 Td (RESEARCH USE ONLY \(RUO\)) Tj ET
+0.2 0.25 0.33 rg
+BT /F1 9.5 Tf 52 550 Td (This product is supplied strictly for laboratory and research use only.) Tj ET
+BT /F1 9.5 Tf 52 534 Td (Not intended for human, diagnostic, or clinical/therapeutic applications.) Tj ET
+BT /F1 9.5 Tf 44 486 Td (Replace assets/catalogs/BRF-DPSC-009.pdf with official datasheet.) Tj ET
+0.4 0.45 0.55 rg
+BT /F1 9 Tf 44 90 Td (Office: Shiraz, Fars Science & Technology Park | Lab: Khalili Hospital, Shiraz) Tj ET
+BT /F1 9 Tf 44 74 Td (Tel: 09309777406 | Social: @Bina_Roshana) Tj ET
+endstream
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000051 00000 n 
+0000000101 00000 n 
+0000000230 00000 n 
+0000000293 00000 n 
+0000000361 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1635
+%%EOF

@@ -1002,12 +1002,16 @@ textarea {
   .menu-toggle {
     display: block;
   }
-  .navlinks {
+    .navlinks {
     display: none;
     position: absolute;
     top: 70px;
     right: 0;
     left: 0;
+    max-height: calc(100vh - 72px);
+    max-height: calc(100dvh - 72px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     background: #fff;
     border-bottom: 1px solid var(--line);
     padding: 12px 20px 20px;

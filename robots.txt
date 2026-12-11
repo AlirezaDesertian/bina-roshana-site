@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alirezadesertian.github.io/bina-roshana-site/sitemap.xml
